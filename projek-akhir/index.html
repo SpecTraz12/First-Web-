@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartu Perkejanaln interaktif - HTML5 Canvas</title>
+    <style>
+     body {
+        margin: 0;
+        background-color: #0f172a;
+        color: #f8fafc;
+        font-family: "Segoe UI", Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+     }
+
+     h2 {
+        margin: 0 0 6px 0;
+        color: #38bdf8;
+     }
+
+     .petunjuk {
+        margin: 0 0 14px 0;
+        font-size: 0.95rem;
+        color: #cbd5e1;
+        text-align: center;
+     }
+
+     .petunjuk kbd {
+        background: #ee4155;
+        padding: 2px 7px;
+        border-radius: 5px;
+        border: 1px solid #475569;
+        color: #fbbf24;
+        font-weight: bold;
+     }
+
+     canvas {
+        border: 4px solid #38bdf8;
+        border-radius: 16px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+        cursor: pointer;
+     }
+    </style>
+</head>
+<body>
+    <h2>Kartu Digital Perkenalan Interaktif</h2>
+    <p class="petunjuk">
+        <strong>Klik Karakter</strong> untuk ganti kostum &amp; dialog &nbsp;| &nbsp;
+        Gerak: <kbd>A</kbd> Kiri, zsedded<kbd>D</kbd> Kanan &nbsp;| &nbsp;
+        Ganti Tema: <kbd>1</kbd> Tema 1, <kbd>2</kbd> Tema 2, <kbd>3</kbd> Tema 3 &nbsp;| &nbsp;
+        <kbd>Spasi</kbd> Lompat!
+    </p>
+<canvas id="layarKartu" width="820" height="500"></canvas>
+
+<script src="kartu.js"></script>
+
+</body>
+</html>
